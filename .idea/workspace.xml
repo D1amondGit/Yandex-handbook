@@ -4,15 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3751878-c012-46d5-82b5-31332175a8b1" name="Changes" comment="18.10.2026">
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/O.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/P.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/Q.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/R.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/S.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/T.py" afterDir="false" />
+    <list default="true" id="b3751878-c012-46d5-82b5-31332175a8b1" name="Changes" comment="05.11.2026">
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.4_CollectionsProcessing/P.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.4_CollectionsProcessing/Q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.4_CollectionsProcessing/T.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/A.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/B.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/C.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/D.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/E.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/F.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/G.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/H.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/I.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/answer.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/cyrillic.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/first.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/numbers.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/second.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/some_file.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.5_StreamInputs/transliteration.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Yandex-handbook_Python/data.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/N.py" beforeDir="false" afterPath="$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.3_ListComprehensions/N.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,7 +95,18 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Пользователь/PycharmProjects/Yandex-handbook&quot;
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Пользователь/PycharmProjects/Yandex-handbook&quot;,
+    &quot;local.pythonquest.3.4.ac.E.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.F.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.G.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.H.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.I.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.J.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.3.4.ac.K.py&quot;: &quot;2026-11-04&quot;,
+    &quot;local.pythonquest.focus.2026-11-04&quot;: &quot;3600&quot;,
+    &quot;local.pythonquest.focus.2026-11-06&quot;: &quot;395&quot;,
+    &quot;local.pythonquest.pending&quot;: &quot;3.4:41240:170665278:L:O&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -188,7 +212,31 @@
       <option name="project" value="LOCAL" />
       <updated>1792351977711</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="19.10.2026">
+      <option name="closed" value="true" />
+      <created>1792435959774</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1792435959774</updated>
+    </task>
+    <task id="LOCAL-00012" summary="04.11.2026">
+      <option name="closed" value="true" />
+      <created>1793809854964</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1793809854964</updated>
+    </task>
+    <task id="LOCAL-00013" summary="05.11.2026">
+      <option name="closed" value="true" />
+      <created>1793908046382</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1793908046382</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -208,7 +256,10 @@
     <MESSAGE value="02.10.2026" />
     <MESSAGE value="13.10.2026" />
     <MESSAGE value="18.10.2026" />
-    <option name="LAST_COMMIT_MESSAGE" value="18.10.2026" />
+    <MESSAGE value="19.10.2026" />
+    <MESSAGE value="04.11.2026" />
+    <MESSAGE value="05.11.2026" />
+    <option name="LAST_COMMIT_MESSAGE" value="05.11.2026" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -444,14 +495,19 @@
           <option name="timeStamp" value="83" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Yandex-handbook_Python/test.py</url>
-          <line>3</line>
-          <option name="timeStamp" value="84" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.2_SetsDictionaries/S.py</url>
           <line>5</line>
           <option name="timeStamp" value="85" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.4_CollectionsProcessing/M.py</url>
+          <line>2</line>
+          <option name="timeStamp" value="86" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/Yandex-handbook_Python/CollectionsAndMemoryManagement/3.4_CollectionsProcessing/M.py</url>
+          <line>4</line>
+          <option name="timeStamp" value="87" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
